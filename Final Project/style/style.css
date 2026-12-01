@@ -23,6 +23,48 @@ nav a {
       transition: background-color 0.3s ease;
 }
 
+    .home-hero {
+       display: grid;
+       grid-template-columns: 1fr 1fr;
+       align-items: center;
+       gap: 6vw;
+       max-width: 1280px;
+       margin: 0 4vw;
+       padding: 48px 24px;
+    }
+
+    .home-hero__img {
+        width: 100%;
+        max-width: 600px;
+        aspect-ratio: 1/1;
+        border-radius: 12px;
+        object-fit: cover;
+        box-shadow: 8px 8px 0 #8360a2ff;
+    }
+
+    .hero-text {
+        text-align: center;
+        padding: 40px 28px;
+        background-color: rgba(131,96,162,.12);
+        border-radius: 12px;
+    }
+
+    .hero-text p {
+        font-size: 1.6rem;
+        line-height: 1.6;
+    }
+
+    .hero-text h1 {
+        color: #6437b7ff;
+        font-size: clanp(2.5rem, 5vw, 4rem);
+        margin-top: 0;
+    }
+    @media (max-width: 700px) {
+        .home-hero {
+            grid-template-columns: 1fr;
+
+        }
+
 nav a,
 nav a:visited,
 nav a:hover,
