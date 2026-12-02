@@ -324,15 +324,15 @@ tbody td:first-child {
     grid-template-columns: repeat(3, minmax(175px, 1fr));
     gap: 10px;
     justify-content: center;
-    max-width: 920px;
+    max-width: 1300px;
     margin: 0 auto;
 }
 
 #gallery img ,
 .photo-card img {
     display: block;
-    width: 300px;
-    height: 300px;
+    width: 360px;
+    height: 360px;
     border: none;
     object-fit: cover;
 
@@ -345,7 +345,7 @@ tbody td:first-child {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 300px;
+    width: 360px;
 }
 
 
