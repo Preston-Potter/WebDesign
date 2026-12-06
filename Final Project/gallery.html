@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    </head>
+   
 
 </head>
     <!---------------HTML--------------->
@@ -98,6 +98,34 @@
                 <img src="Images/Trees2 (Medium).jpg">
      
 </div>
+</div>
 
+<dialog id="image-viewer" aria-label="image viewer">
+    <button id="close-viewer" type="button" aria-label="Close Image">x</button>
+    <img alt="">
+
+</dialog>
+<script>
+    const viewer = document.getElementById('image-viewer');
+    const largeImage = viewer.querySelector('img');
+
+    document.querySelectorAll("#gallery img").forEach((thumbnail) => {
+        thumbnail.addEventListener('click', () => {
+            largeImage.src = thumbnail.dataset.fullsize || thumbnail.src;
+            largeImage.alt = thumbnail.alt;
+            viewer.showModal();
+        });
+    });
+
+    document.getElementById('close-viewer').addEventListener('click', () => {
+        viewer.close();
+    });
+
+    viewer.addEventListener('click', (event) => {
+        if (event.target === viewer) {
+            viewer.close();
+        }
+    });
+</script>
     </body>
 </html>

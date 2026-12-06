@@ -414,3 +414,43 @@ tbody td:first-child {
         align-items: center;
     }
 }
+
+/*Image Zoom*/
+
+#gallery img {
+    cursor: zoom-in;
+}
+
+#image-viewer {
+    position: fixed;
+ max-width: 90vw;
+ max-height: 90vh;
+padding: 48px 16px 16px;
+border: 0;
+background: transparent;
+}
+#image-viewer: ::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+#image-viewer img {
+    display: block;
+    max-width: 88vw;
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    border: none;
+    object-fit: contain;
+
+}
+
+#close-viewer {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    cursor: pointer;
+}
