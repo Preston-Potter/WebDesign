@@ -432,7 +432,7 @@ padding: 48px 16px 16px;
 border: 0;
 background: transparent;
 }
-#image-viewer: ::backdrop {
+#image-viewer::backdrop {
     background: rgba(255, 255, 255, 0.8);
 }
 
