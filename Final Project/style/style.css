@@ -331,8 +331,10 @@ tbody td:first-child {
 #gallery img ,
 .photo-card img {
     display: block;
-    width: 450px;
-    height: 450px;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    aspect-ratio: 1;
     border: none;
     object-fit: cover;
 
@@ -345,7 +347,8 @@ tbody td:first-child {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 450px;
+    width: 100%;
+    min-width: 0;
 }
 
 
