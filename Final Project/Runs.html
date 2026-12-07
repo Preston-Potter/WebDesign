@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>Shots of Winter</title>
+<link rel="stylesheet" href="style/style.css">
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    </head>
+
+<body>
+   
+        <nav>
+<ul>
+     <li><a href="index.html"><img src="Images/Icons/HomeIcon (Small).png" alt="Home" class="nav-icon">
+        Home</a></li>
+    <li><a href="aboutme.html"><img src="Images/Icons/AboutMeIcon (Small).png" alt="About Me" class="nav-icon">
+        About Me</a></li>     
+    <li><a href="info.html"><img src="Images/Icons/MountainIcon (Small).png" alt="Info" class="nav-icon">
+        Info</a></li>
+    <li><a href="gallery.html">
+        <img src="Images/Icons/CameraIcon (Small).png" alt="Gallery" class="nav-icon">
+        Gallery
+    </a>
+</li>
+</ul>
+        </nav>
+         <h1>Runs</h1>
+         <p class="runs-intro">My favorite runs at Missoula Snowbowl</p>
+
+         <div class="runs-toolbar">
+            <label for="run-sort">Sort Runs</label>
+            <select id="run-sort">
+                <option value="all">All</option>
+                <option value="blue-square">Blue Square</option>
+                <option value="black-diamond">Black Diamond</option>
+                
+            </select>
+            </div>
+
+            <section class="run-list" id="run-list" aria-label="Snowbowl runs">
+                <article class="run-card" data-difficulty="blue-square">
+                    <div>
+                    <h2 class="run-title">
+                        <span class="run-name">First Run</span>
+                        <span class="run-mountain">Moutain Name</span>
+                    </h2>
+                    <p class="run-description">Description</p>
+                    <p class="run-difficulty">
+                        <img class="difficulty-icon" src="Images/Icons/BlueSquareIcon (Small).png" alt="Blue Square">
+                        Blue Square
+                    </p>
+                    </div>
+                    <img class="run-photo"
+                        src="Images/Distant (Medium).jpg" alt=""> 
+                </article>
+
+                  <article class="run-card" data-difficulty="black-diamond">
+                    <div>
+                    <h2 class="run-title">
+                        <span class="run-name">Second Run</span>
+                        <span class="run-mountain">Moutain Name</span>
+                    </h2>
+                    <p class="run-description">Description</p>
+                    <p class="run-difficulty">
+                        <img class="difficulty-icon" src="Images/Icons/BlackDiamondIcon (Small).png" alt="Black Diamond">
+                        Black Diamond
+                    </p>
+                    </div>
+                    <img class="run-photo"
+                        src="Images/Distant (Medium).jpg" alt=""> 
+                </article>
+            </section>
+
+        
+
+       <script>
+        const difficultyFilter = document.getElementById('run-sort');
+        const runList = document.querySelectorAll('.run-card');
+
+        function filterRuns() {
+            const selectedDifficulty = difficultyFilter.value;
+
+            runList.forEach((card) => {
+                card.hidden = selectedDifficulty !== "all" && card.dataset.difficulty !== selectedDifficulty;
+            });
+        }
+
+        difficultyFilter.addEventListener('change', filterRuns); filterRuns(); // Initial filter on page load
+       </script>
+
+         <footer>Snowbowl</footer>                
