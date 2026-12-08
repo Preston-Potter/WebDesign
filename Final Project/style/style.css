@@ -605,17 +605,7 @@ color: rgb(4, 93, 183);
     line-height: 1.6;
 }
 
-.about-page .about-intro__text {
-    margin: 0;
-    color: rgb(4, 93, 183);
-    font-family: 'Franklin Gothic Medium';
-    font-size: .9rem;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
 
-
-}
 
 .about-highlights {
     display: grid;
