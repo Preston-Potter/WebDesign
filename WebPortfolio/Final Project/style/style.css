@@ -668,3 +668,7 @@ color: rgb(4, 93, 183);
 .site-button:focus-visible {
     background-color: rgb(10, 89, 169);
 }
+
+.portfolio-cards .about-card h3 {
+    font-size: 1.2rem;
+}
