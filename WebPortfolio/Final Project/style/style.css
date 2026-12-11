@@ -696,3 +696,14 @@ footer p {
    padding: 0;
    font-size: .9rem;
 }
+
+.about-page > h1 {
+    font-family: 'Franklin Gothic Medium';
+    margin-bottom: 24px;
+
+}
+
+body {
+    background-color: rgb(163, 195, 255);
+    background-image: none;
+}
