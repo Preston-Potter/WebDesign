@@ -490,7 +490,8 @@ background: transparent;
 }
 
 .run-list {
-    align-items: start;
+    align-items: stretch;
+    grid-auto-rows: 1fr;
     display: grid;
    grid-template-columns: repeat(2, minmax(0, 1fr));
    gap: 20px;
@@ -499,7 +500,9 @@ background: transparent;
    padding: 0 20px;
    text-align: left;
 }
-
+.run-card > div {
+    flex: 1;
+}
 .run-card {
  display: flex;
  flex-direction: column;
