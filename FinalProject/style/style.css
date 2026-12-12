@@ -732,7 +732,7 @@ h6,
 @keyframes card-arrive {
     from {
         opacity: 0;
-        transform: translateY(10px);
+        transform: translateY(28px);
     
     }
     to {
@@ -743,7 +743,7 @@ h6,
 
 .about-card,
 .run-card {
-    animation: card-arrive 450ms ease forwards;
+    animation: card-arrive 1s ease-out both;
 }
 
 @media (prefers-reduced-motion: reduce) {
