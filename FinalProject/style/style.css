@@ -752,21 +752,6 @@ h6,
     transition: transform .35s ease;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .run-card,
-    .run-photo {
-        transition: none;
-        animation: none;
-    }
-    .run-card:hover {
-        transform: none;
-        box-shadow: none;
-        animation: none;
-    }
-    .run-card:hover .run-photo {
-        transform: none;
-    }
-}
 
 
 
@@ -774,6 +759,3 @@ h6,
 
 
 
-.run-card:hover {
-    outline: 5px solid red !important;
-}
