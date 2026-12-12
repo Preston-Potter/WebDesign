@@ -557,15 +557,27 @@ color: rgb(4, 93, 183);
 }
 
 .run-title {
-    margin: 0 0 12px;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap:12px;
 
 }
 
 .run-name {
-    display: block;
-    font-size: clamp(1.8rem, 3vw, 2.4rem);
-    line-height: 1.1;
+    display: inline;
 }
+
+.run-title .run-mountain {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    color: #111;
+    font-family: 'Kanit', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
 
 .run-card > div {
     padding: 16px 20px 8px;
