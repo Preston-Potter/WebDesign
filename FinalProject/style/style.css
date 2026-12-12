@@ -556,6 +556,16 @@ color: rgb(4, 93, 183);
 
 }
 
+.run-title {
+    margin: 0 0 12px;
+
+}
+
+.run-name {
+    display: block;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    line-height: 1.1;
+}
 @media (max-width: 700px) {
     .run-list {
         grid-template-columns: 1fr;
