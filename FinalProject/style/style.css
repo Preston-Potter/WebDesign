@@ -731,8 +731,7 @@ h6,
 
 @keyframes run-card-lift {
     from { transform: translateY(0); }
-    to { transform: translateY(-6px); }
-
+    to { transform: translateY(-12px); }
 }
 
 .run-card {
@@ -740,13 +739,13 @@ h6,
 }
 
 .run-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-12px);
     box-shadow: 0 10px 24px rgba(4, 93, 183, 0.3);
     animation: run-card-lift 0.3s ease-out;
 }
 
 .run-card:hover .run-photo {
-    transform: scale(1.05);
+    transform: scale(1.08);
 }
 
 .run-photo {
@@ -757,7 +756,7 @@ h6,
     .run-card,
     .run-photo {
         transition: none;
-       
+        animation: none;
     }
     .run-card:hover {
         transform: none;
