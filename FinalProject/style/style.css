@@ -767,3 +767,13 @@ h6,
         transform: none;
     }
 }
+
+
+
+
+
+
+
+.run-card:hover {
+    outline: 5px solid red !important;
+}
