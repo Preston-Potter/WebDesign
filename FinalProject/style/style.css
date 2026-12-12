@@ -729,26 +729,38 @@ h6,
 }
 
 
-@keyframes card-arrive {
-    from {
-        opacity: 0;
-        transform: translateY(28px);
-    
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+@keyframes run-card-lift {
+    from { transform: translateY(0); }
+    to { transform: translateY(-6px); }
+
 }
 
-.about-card,
 .run-card {
-    animation: card-arrive 1s ease-out both;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.run-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(4, 93, 183, 0.3);
+    animation: run-card-lift 0.3s ease out;
+}
+
+.run-photo {
+    transition: transform .35s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .about-card,
-    .run-card {
+    .run-card,
+    .run-photo {
+        transition: none;
+       
+    }
+    .run-card:hover {
+        transform: none;
+        box-shadow: none;
         animation: none;
+    }
+    .run-card:hover .run-photo {
+        transform: none;
     }
 }
