@@ -1,3 +1,5 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kanit:wght@400;500;600;700&display=swap');
 nav li {
     list-style-type: none;
 color:rgb(0, 0, 128);
@@ -651,4 +653,29 @@ color: rgb(4, 93, 183);
     .about-intro {
         padding: 18px;
     }
+}
+
+body,
+nav,
+nav li,
+nav a,
+footer,
+.run-card,
+button,
+input,
+select,
+textarea {
+    font-family: 'Kanit', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.card h2,
+.about-page .about-intro__text h2,
+.about-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
 }
