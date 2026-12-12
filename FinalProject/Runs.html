@@ -167,7 +167,11 @@
         difficultyFilter.addEventListener('change', filterRuns); filterRuns(); // Initial filter on page load
        </script>
 
-         <footer>Snowbowl</footer> 
-         
+     <footer>
+   <p>&copy; <span id="year"></span> Preston Potter</p>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</footer>
          </body>
          </html>
