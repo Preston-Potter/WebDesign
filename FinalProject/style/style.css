@@ -757,7 +757,9 @@ h6,
     transition: transform .35s ease;
 }
 
-
+.info-page hero-text h1 {
+    color: rgb(4, 93, 183);
+}
 
 
 
