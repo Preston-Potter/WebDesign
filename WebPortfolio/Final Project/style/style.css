@@ -56,7 +56,7 @@ nav a {
 
     .hero-text h1 {
         color: #000000;
-        font-size: clanp(2.5rem, 5vw, 4rem);
+        font-size: clamp(2.5rem, 5vw, 4rem);
         margin-top: 0;
     }
     @media (max-width: 700px) {
@@ -513,7 +513,7 @@ background: transparent;
 .run-mountain {
   display: inline-block;
   padding: 4px 8px;
-  background-color: none;
+  background-color: transparent;
 color: rgb(4, 93, 183);
   font-weight: bold;
   border-radius: 0px;
@@ -615,7 +615,7 @@ color: rgb(4, 93, 183);
 
 .about-card {
     overflow: hidden;
-    border-radius: 2px solid rgb(4, 93, 183, .35);
+    border: 2px solid rgb(4, 93, 183, .35);
     border-radius: 20px;
     background: rgba(255, 255, 255, 0.9);
     text-align: left;
@@ -630,7 +630,7 @@ color: rgb(4, 93, 183);
     object-fit: cover;
 }
 
-.about-card h3 {
+.about-card h2 {
     margin: 16px 18px 8px;
     color: rgb(4, 93, 183);
     font-family: 'Franklin Gothic Medium';
@@ -669,7 +669,7 @@ color: rgb(4, 93, 183);
     background-color: rgb(10, 89, 169);
 }
 
-.portfolio-cards .about-card h3 {
+.portfolio-cards .about-card h2 {
     font-size: 1.2rem;
 }
 
