@@ -12,7 +12,7 @@ I tried to balance creativity and user experience by simplifying a lot of elemen
 
 I think I am most proud of my updated gallery page, I think the layout fits pretty well and also being able to open the images fixes the issue I was having with the differences in vertical/horizontal images. 
 
-I am also proud of the improvements I made to the runs section, taking it from a small, not very visually appealing table to its own full page with images and descriptions, and I like that layout overall as well. 
+I am also proud of the improvements I made to the runs section, taking it from a small, not very visually appealing table to its own full page with images and descriptions, and I like that layout overall as well. I also added an animation when hovering the cards.
 
 4. What 2 skills did you learn over the semester that most influenced an aspect of your creative practice?
 
