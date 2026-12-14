@@ -19,7 +19,7 @@ I am also proud of the improvements I made to the runs section, taking it from a
 I think one skill I learned is maintaining consistency, and maintaining it through the whole site and really focusing on the project as a whole, as I feel like early on I was taking it more page by page as their own projects. 
 
 
-Another skill is the creation of wireframes, before this class I pretty much always just jumped straight into projects and would sometimes get lost, but even when I did not quite follow them or altered them, the wireframes served as a great starting point to try to work towards. 
+Another skill is the creation of wireframes. Before this class I pretty much always just jumped straight into projects and would sometimes get lost, but even when I did not quite follow them or altered them, the wireframes served as a great starting point to try to work towards. 
 
 
 5. Describe how you see yourself applying 2 or more of the takeaways you've identified above into your future creative practice.
